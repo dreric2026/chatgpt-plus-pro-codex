@@ -19,6 +19,8 @@
 open.aixufei.com
 
 这里主要整理国内用户常见的开通、续费、方案选择和使用注意事项。
+<img width="2452" height="1542" alt="image" src="https://github.com/user-attachments/assets/b6f5b26f-4de5-47fc-ad14-cf9fb56630b1" />
+
 
 ## 一、为什么国内用户开通 ChatGPT Plus 会比较麻烦？
 
@@ -251,6 +253,8 @@ AI 生成的代码一定要人工检查，尤其是涉及安全、权限、支�
 遇到问题有没有人处理。
 
 如果你正在了解 ChatGPT Plus / Pro / Codex 的国内使用和充值问题，可以先看：
+<img width="1731" height="1155" alt="image" src="https://github.com/user-attachments/assets/2e2b16f6-eecf-4412-8ead-1e661d2d8e2e" />
+
 
 open.aixufei.com
 
